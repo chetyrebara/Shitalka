@@ -1,4 +1,5 @@
 ﻿using SQLite;
+using System.Linq;
 
 namespace Shitalka.Database
 {
