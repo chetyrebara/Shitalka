@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Prilka/Shitalka.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>

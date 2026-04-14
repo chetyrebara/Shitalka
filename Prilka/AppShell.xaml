@@ -1,0 +1,14 @@
+<Shell xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+       xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+       x:Class="Shitalka.AppShell"
+       xmlns:local="clr-namespace:Shitalka"
+       FlyoutBehavior="Disabled">
+    <!-- Отключаем боковое меню -->
+
+    <!-- Оставляем только одну страницу без вкладок -->
+    <ShellContent 
+        Title="Shitalka"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+
+</Shell>
